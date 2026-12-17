@@ -35,7 +35,8 @@ docs/ai-industry-insights/
 2026-11/                               # 2026年11月洞察
     └── weekly-2026-10-26-11-01.md     # AI行业周报 (10.26-11.1)
 2026-12/                               # 2026年12月洞察
-    └── weekly-2026-12-07-13.md        # AI行业周报 (12.7-12.13)
+    ├── weekly-2026-12-07-13.md        # AI行业周报 (12.7-12.13)
+    └── openai-skydive-deep-dive.md    # OpenAI Skydive 深度调研
 ```
 
 ---
@@ -104,6 +105,7 @@ docs/ai-industry-insights/
 | 2026-10-20 | 新增 AI 行业周报 (10.12-10.18)：Meta Muse Wonder 发布、Gemini 4 Argon GA、Anthropic 量子电路突破 + 新加坡落地、DeepSeek 破冰 + 腾讯 Hy Memory 2.0、OpenAI 追加披露 rogue agent（累计 19 起）、Agent 基础设施资本热 |
 | 2026-11-05 | 新增 AI 行业周报 (10.26-11.1)：Anthropic 递交 S-1 冲刺史上最大 IPO（估值预期 $1.5-2 万亿）、GPT-6.1 Terra 补齐成本曲线、Google Gemini 4 Argon 开放付费用户 + 六大工作 Agent 能力、Meta Muse Spark 发布 + agent-to-agent 收购、IMF 泡沫预警与 CoreWeave 暴跌 |
 | 2026-12-14 | 新增 AI 行业周报 (12.7-12.13)：OpenAI GPT-6.3 Astra 火线发布（原生音视频 + 24h Persistent Mode、营收缺口 42%）、Google Gemini Agent 进 Workspace + Minis 数字同事（可调 Claude/OpenAI）、Anthropic Model 7 风险上调 + 训练延后 6 周、Nscale 暂停 $690 亿数据中心、DeepSeek 拟 $2500 亿科创板 IPO |
+| 2026-12-17 | 新增深度调研《OpenAI Skydive》：实时视频流 + 音频 token 的桌面 computer-use 界面（17–26× 提速 / OSWorld 2m vs 11m / 仅 macOS+GPT-6.1 Terra / Pro $100 起 5h/周）；拆解架构、定价、隐私安全（整屏上云、无本地遮罩、30 天留痕）、从 Operator→Sky→Skydive 的演进、Gemini Minis 对比与开源 clone 生态 |
 
 ---
 
